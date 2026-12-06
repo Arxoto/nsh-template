@@ -1,6 +1,4 @@
-/* 让 tailwindCSS 插件生效 */
+/* 基于 nsh.json 自动生成，可令 tailwindCSS 插件正确识别并进行代码提示 */
 @import "tailwindcss";
 
-/* 与 nsh.json "tailwind" 字段对应，以支持扩展类名 */
-@theme {
-}
+/* 无 theme ，可在 nsh.json 的 "tailwind" 下扩展它 */

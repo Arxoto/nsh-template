@@ -8,8 +8,13 @@
 
 其他参考命令
 ```sh
-cargo fmt && cargo clippy  # 格式化并分析 rust 代码
-nsh check                  # 类型检查，为 Rust 中的组件生成对应的 TS 类型
-nsh build                  # 构建应用
-nsh package                # 以 release 模式构建可安装的应用 --target macos, linux, windows
+# 根据 nsh.json 自动生成 .tailwind\intellisense.css
+uv run ./scripts/generate_tailwind_intellisense.py
+
+# 格式化并分析 rust 代码
+cargo fmt && cargo clippy
+
+nsh check      # 类型检查，为 Rust 中的组件生成对应的 TS 类型
+nsh build      # 构建应用
+nsh package    # 以 release 模式构建可安装的应用 --target macos, linux, windows
 ```
