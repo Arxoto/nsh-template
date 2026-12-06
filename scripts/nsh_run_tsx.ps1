@@ -1,0 +1,1 @@
+nsh run App.tsx

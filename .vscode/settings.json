@@ -1,0 +1,19 @@
+{
+    "[typescriptreact]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.quickSuggestions": {
+            "strings": "on"
+        },
+        "editor.suggest.insertMode": "replace"
+    },
+    // "css.validate": false, // 解决 @theme 语法提示 media query expected
+    "files.associations": {
+        "*.tsx": "typescriptreact",
+        "*.css": "tailwindcss",
+    },
+    "tailwindCSS.classAttributes": [
+        "class",
+        "classList"
+    ],
+    "tailwindCSS.experimental.configFile": ".tailwind/intellisense.css",
+}

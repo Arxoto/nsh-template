@@ -1,0 +1,6 @@
+/* 让 tailwindCSS 插件生效 */
+@import "tailwindcss";
+
+/* 与 nsh.json "tailwind" 字段对应，以支持扩展类名 */
+@theme {
+}
