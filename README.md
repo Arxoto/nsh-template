@@ -4,7 +4,7 @@
 
 项目有两个入口：
 - `nsh run` 默认 rust 入口 (no JS runtime) ，通过 `nsh.json` 指定根 (`"root": "App"`)
-- `nsh run App.tsx` 指定 tsx 入口，运行于 QuickJS ，支持热更新、用于快速迭代
+- `nsh run --target web App.tsx` 指定 tsx 入口，运行于 QuickJS ，支持热更新、用于快速迭代
 
 其他参考命令
 ```sh

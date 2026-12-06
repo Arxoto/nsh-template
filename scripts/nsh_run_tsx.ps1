@@ -1,1 +1,1 @@
-nsh run App.tsx
+nsh run --target web App.tsx
